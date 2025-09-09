@@ -7,8 +7,8 @@
 
 1.  **Склонируйте репозиторий:**
     ```bash
-    git clone https://github.com/YourUsername/bitcoin-price-microservice.git
-    cd bitcoin-price-microservice
+    git clone https://github.com/YourUsername/Binance.TT.git
+    cd binance
     ```
 2.  **Установите зависимости:**
     ```bash
@@ -30,12 +30,12 @@
 
 3.  **Соберите Docker-образ:**
     ```bash
-    docker build -t bitcoin-pricer .
+    docker build -t binance .
     ```
 
 4.  **Запустите контейнер:**
     ```bash
-    docker run --rm -p 4000:3000 --env-file .env -d --name bitcoin-app bitcoin-pricer
+    docker run --rm -p 4000:3000 --env-file .env -d --name bitcoin-app binance
     ```
     Приложение будет доступно по адресу `http://localhost:4000`.
 
